@@ -1,0 +1,45 @@
+<?svml using="@hypit/markup@1"?>
+<!--
+  Hypit Shop｜跨境竖屏 9:16 平台 UI 安全区 Frame 模板
+  基于 @hypit/spatial@1 百分比坐标，自动适配 720x1280（draft-cheap）与 1080x1920（prod-hd）。
+  所有字幕、Hook 标题、价格贴纸、实拍画中画卡片必须约束在以下安全 Frame 内。
+-->
+<svml>
+  <import as="space" from="@hypit/spatial@1"/>
+
+  <!-- 精修放量档默认 1080x1920；测品草稿档可改为 720x1280 -->
+  <space:Canvas id="canvas" width="1080" height="1920"/>
+
+  <!-- 全画布背景轨道（仅限背景视频/氛围底图，不放关键文案） -->
+  <space:Frame id="full-bleed" within={canvas.bounds}
+    left="0%" top="0%" right="100%" bottom="100%"/>
+
+  <!-- 1. TikTok Shop 严格安全区（避开顶部 14%、右侧 16% 互动栏、底部 32% 小黄车及文案区） -->
+  <space:Frame id="safe-tkshop" within={canvas.bounds}
+    left="6%" top="14%" right="84%" bottom="68%"/>
+
+  <!-- 2. Meta Reels / YouTube Shorts 通用安全区（底部无小黄车，避开底部 24%） -->
+  <space:Frame id="safe-reels-shorts" within={canvas.bounds}
+    left="6%" top="14%" right="84%" bottom="76%"/>
+
+  <!-- 3. 跨境带货黄金视觉分区（基于 safe-tkshop 严格标准，跨平台全兼容） -->
+  <!-- 前 3 秒大字 Hook 标题区 -->
+  <space:Frame id="hook-banner" within={canvas.bounds}
+    left="6%" top="15%" right="84%" bottom="28%"/>
+
+  <!-- 中景真实产品展示 / 画中画卡片区（防遮人脸且居中吸睛） -->
+  <space:Frame id="product-stage" within={canvas.bounds}
+    left="8%" top="29%" right="82%" bottom="54%"/>
+
+  <!-- 右上角轻量产品浮窗 / 品牌角标区（适合达人口播+商品画中画） -->
+  <space:Frame id="product-pip-top-right" within={canvas.bounds}
+    left="54%" top="16%" right="83%" bottom="38%"/>
+
+  <!-- 黄金口播字幕区（位于小黄车正上方，高可读且不遮主画面） -->
+  <space:Frame id="caption-zone" within={canvas.bounds}
+    left="6%" top="55%" right="84%" bottom="67%"/>
+
+  <!-- 结尾价格锚点 / 折扣贴纸 / CTA 卡片区 -->
+  <space:Frame id="cta-card-zone" within={canvas.bounds}
+    left="8%" top="50%" right="82%" bottom="67%"/>
+</svml>

@@ -1,0 +1,77 @@
+{
+  "sku_id": "MGDK01",
+  "master_build_id": "bld_REPLACE_WITH_MASTER_BUILD_ID",
+  "profile": "draft-cheap",
+  "batch_budget_cap_usd": 3.0,
+  "unit_cost_estimates_usd": {
+    "full": 0.95,
+    "hook_only": 0.30,
+    "overlay_only": 0.00,
+    "dub_only": 0.15
+  },
+  "variants": [
+    {
+      "variant_id": "H1_US_TKShop",
+      "site": "US",
+      "platform": "TKShop",
+      "language": "en-US",
+      "format": "PAS",
+      "hook_id": "H1",
+      "offer_id": "OFF30",
+      "ratio": "9x16",
+      "reuse_mode": "full",
+      "script": {
+        "hook": "Stop scrolling if your nightstand looks like a rat's nest of tangled cables.",
+        "body": "This pocket-size 3-in-1 magnetic dock snaps your phone, watch, and earbuds on one clean pad—and folds down to 0.9 inches for travel.",
+        "cta": "Tap the orange cart below while the 30% off deal is still active."
+      },
+      "overlays": {
+        "hook_title": "Tangled Cables Everywhere?",
+        "price_badge": "$29.99 (30% OFF)",
+        "cta_text": "Tap Orange Cart Below"
+      }
+    },
+    {
+      "variant_id": "H2_US_TKShop",
+      "site": "US",
+      "platform": "TKShop",
+      "language": "en-US",
+      "format": "PAS",
+      "hook_id": "H2",
+      "offer_id": "OFF30",
+      "ratio": "9x16",
+      "reuse_mode": "hook_only",
+      "script": {
+        "hook": "I ditched three separate chargers in my backpack the moment I tried this.",
+        "body": "This pocket-size 3-in-1 magnetic dock snaps your phone, watch, and earbuds on one clean pad—and folds down to 0.9 inches for travel.",
+        "cta": "Tap the orange cart below while the 30% off deal is still active."
+      },
+      "overlays": {
+        "hook_title": "3 Chargers -> 1 Pocket Dock",
+        "price_badge": "$29.99 (30% OFF)",
+        "cta_text": "Tap Orange Cart Below"
+      }
+    },
+    {
+      "variant_id": "H1_US_Meta",
+      "site": "US",
+      "platform": "Meta",
+      "language": "en-US",
+      "format": "PAS",
+      "hook_id": "H1",
+      "offer_id": "OFF30",
+      "ratio": "9x16",
+      "reuse_mode": "overlay_only",
+      "script": {
+        "hook": "Stop scrolling if your nightstand looks like a rat's nest of tangled cables.",
+        "body": "This pocket-size 3-in-1 magnetic dock snaps your phone, watch, and earbuds on one clean pad—and folds down to 0.9 inches for travel.",
+        "cta": "Tap Shop Now below to grab yours at 30% off today."
+      },
+      "overlays": {
+        "hook_title": "Tangled Cables Everywhere?",
+        "price_badge": "$29.99 (30% OFF)",
+        "cta_text": "Shop Now"
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "sku_id": "MGDK01",
+  "product_name": "FoldFlat 3-in-1 Magnetic Charging Dock",
+  "category": "consumer_electronics",
+  "brand": "YourBrand",
+  "target_sites": [
+    {
+      "site": "US",
+      "language": "en-US",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "unit_system": "imperial",
+      "price": 29.99,
+      "compare_at_price": 42.99,
+      "offer_label": "30% OFF",
+      "offer_id": "OFF30",
+      "shipping_policy": "Free US shipping over $35"
+    }
+  ],
+  "verified_facts": {
+    "dimensions": "3.1 in x 3.1 in x 0.9 in folded",
+    "weight": "6.2 oz",
+    "materials": "Matte ABS + soft-touch silicone pad",
+    "power_input": "USB-C 20W adapter included (US plug)",
+    "compatibility": "Qi2 / MagSafe phones, Apple Watch, wireless earbuds",
+    "in_the_box": [
+      "1x FoldFlat 3-in-1 Magnetic Dock",
+      "1x 4 ft braided USB-C cable",
+      "1x 20W USB-C wall adapter"
+    ]
+  },
+  "core_pain_points": [
+    "Nightstand and travel bag tangled with three separate charging cables",
+    "Bulky desk stands that cannot fit in a carry-on pocket"
+  ],
+  "selling_points_ordered": [
+    "Folds flat to pocket size (0.9 in thick) for travel and clean desks",
+    "Strong magnetic snap charges phone, watch, and earbuds simultaneously",
+    "Doubles as a hands-free viewing stand in portrait or landscape"
+  ],
+  "real_assets": {
+    "cutout_images": [
+      "./kit/cutouts/front-transparent.png",
+      "./kit/cutouts/folded-transparent.png"
+    ],
+    "studio_images": [
+      "./kit/studio/in-the-box.jpg"
+    ],
+    "raw_video_clips": [
+      "./kit/raw-footage/snap-demo.mp4",
+      "./kit/raw-footage/fold-flat.mp4"
+    ],
+    "brand_logo": "./kit/brand/logo.svg"
+  },
+  "compliance_notes": {
+    "forbidden_competitor_mentions": ["Anker", "Belkin", "Apple official"],
+    "allow_before_after": true,
+    "before_after_scope": "desk_cable_organization_only"
+  }
+}
